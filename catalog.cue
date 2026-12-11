@@ -188,8 +188,8 @@ catalog: #Catalog & {
 			}
 			modpack: {
 				name:    "Cobblemon Fabric"
-				url:     "https://modrinth.com/modpack/cobblemon-fabric/version/1.7.3"
-				version: "1.7.3"
+				url:     "https://modrinth.com/modpack/cobblemon-fabric/version/1.8.4"
+				version: "1.8.4"
 			}
 			featuredMods: [
 				{name: "Cobblemon", kind: "mod", url: "https://modrinth.com/mod/cobblemon", blurb: {en: "Pokémon catching, training and battling.", sv: "Fånga, träna och slåss med Pokémon."}},
